@@ -1,0 +1,369 @@
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:07] [INFO]: --- Starting E2E password change flow for user: user1 ---
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:07] [INFO]: Received Response: [200 OK] in 61ms
+[2026-06-21 21:16:07] [INFO]: Received Response: [200 OK] in 59ms
+[2026-06-21 21:16:07] [INFO]: Received Response: [200 OK] in 57ms
+[2026-06-21 21:16:07] [INFO]: Received Response: [200 OK] in 57ms
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:16:07] [INFO]: Test result added: [PASSED] Login with Current Password for user: user1
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:16:07] [INFO]: Received Response: [200 OK] in 17ms
+[2026-06-21 21:16:07] [INFO]: Received Response: [404 Not Found] in 12ms
+[2026-06-21 21:16:07] [INFO]: Received Response: [400 Bad Request] in 14ms
+[2026-06-21 21:16:07] [INFO]: Received Response: [400 Bad Request] in 21ms
+[2026-06-21 21:16:07] [INFO]: Test result added: [PASSED] Negative - Invalid User Login for user: nonexistent_user
+[2026-06-21 21:16:07] [INFO]: Test result added: [PASSED] Negative - Empty Password Fields for user: user1
+[2026-06-21 21:16:07] [ERROR]: Exception in E2E password change flow for user user1: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+Expected: [32m200[39m
+Received: [31m400[39m
+[2026-06-21 21:16:07] [INFO]: Test result added: [FAILED] E2E Password Rotation Flow for user: user1
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:07] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:07] [INFO]: Received Response: [401 Unauthorized] in 10ms
+[2026-06-21 21:16:07] [INFO]: Received Response: [401 Unauthorized] in 10ms
+[2026-06-21 21:16:07] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056767851.xlsx
+[2026-06-21 21:16:07] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056767861.xlsx
+[2026-06-21 21:16:07] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056767906.xlsx
+[2026-06-21 21:16:07] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056767902.xlsx
+[2026-06-21 21:16:10] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:10] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:10] [INFO]: --- Starting E2E password change flow for user: user1 ---
+[2026-06-21 21:16:10] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:10] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:10] [INFO]: Received Response: [401 Unauthorized] in 49ms
+[2026-06-21 21:16:10] [INFO]: Received Response: [401 Unauthorized] in 49ms
+[2026-06-21 21:16:10] [INFO]: Received Response: [401 Unauthorized] in 50ms
+[2026-06-21 21:16:10] [INFO]: Received Response: [401 Unauthorized] in 51ms
+[2026-06-21 21:16:10] [ERROR]: Exception in E2E password change flow for user user1: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+Expected: [32m200[39m
+Received: [31m401[39m
+[2026-06-21 21:16:10] [INFO]: Test result added: [FAILED] E2E Password Rotation Flow for user: user1
+[2026-06-21 21:16:11] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056771025.xlsx
+[2026-06-21 21:16:11] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056771031.xlsx
+[2026-06-21 21:16:11] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056771059.xlsx
+[2026-06-21 21:16:11] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056771060.xlsx
+[2026-06-21 21:16:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:13] [INFO]: Received Response: [401 Unauthorized] in 28ms
+[2026-06-21 21:16:13] [INFO]: Received Response: [401 Unauthorized] in 27ms
+[2026-06-21 21:16:13] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056773751.xlsx
+[2026-06-21 21:16:13] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056773751.xlsx
+[2026-06-21 21:16:16] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:16] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:16:16] [INFO]: Received Response: [401 Unauthorized] in 32ms
+[2026-06-21 21:16:16] [INFO]: Received Response: [401 Unauthorized] in 33ms
+[2026-06-21 21:16:16] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056776351.xlsx
+[2026-06-21 21:16:16] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056776365.xlsx
+[2026-06-21 21:19:12] [DEBUG]: Successfully parsed 2 users from Excel sheet: D:\Antigravity\API_Credential_Automation\src\data\users.xlsx
+[2026-06-21 21:19:12] [INFO]: --- Starting E2E password change flow for user: user1 ---
+[2026-06-21 21:19:12] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:12] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:12] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:12] [INFO]: Received Response: [200 OK] in 44ms
+[2026-06-21 21:19:12] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-PuW5B1OTiVJ3FsTsgxTYVLPdfEs\"","date":"Sun, 21 Jun 2026 15:49:12 GMT","connection":"close"}
+[2026-06-21 21:19:12] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:12] [INFO]: Test result added: [PASSED] Login with Current Password for user: user1
+[2026-06-21 21:19:12] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:12] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:12] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:12] [INFO]: Received Response: [200 OK] in 13ms
+[2026-06-21 21:19:12] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 15:49:12 GMT","connection":"close"}
+[2026-06-21 21:19:12] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-21 21:19:12] [INFO]: Test result added: [PASSED] Change Password to New Password for user: user1
+[2026-06-21 21:19:12] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:12] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:12] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:12] [INFO]: Received Response: [200 OK] in 7ms
+[2026-06-21 21:19:12] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-yXaNy4O351j4UIkIL8kUZUuMYRQ\"","date":"Sun, 21 Jun 2026 15:49:12 GMT","connection":"close"}
+[2026-06-21 21:19:12] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:12] [INFO]: Test result added: [PASSED] Verify Login with New Password for user: user1
+[2026-06-21 21:19:12] [INFO]: Reverting password back to original for database consistency...
+[2026-06-21 21:19:12] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:12] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:12] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:12] [INFO]: Received Response: [200 OK] in 7ms
+[2026-06-21 21:19:12] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 15:49:12 GMT","connection":"close"}
+[2026-06-21 21:19:12] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-21 21:19:12] [INFO]: Revert completed successfully for user: user1
+[2026-06-21 21:19:12] [INFO]: --- Starting E2E password change flow for user: user2 ---
+[2026-06-21 21:19:12] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:12] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:12] [DEBUG]: Request Payload: {"username":"user2","password":"*****"}
+[2026-06-21 21:19:12] [INFO]: Received Response: [200 OK] in 7ms
+[2026-06-21 21:19:12] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-BeYscIwYvBjcalpKpf6yeXXth80\"","date":"Sun, 21 Jun 2026 15:49:12 GMT","connection":"close"}
+[2026-06-21 21:19:12] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:12] [INFO]: Test result added: [PASSED] Login with Current Password for user: user2
+[2026-06-21 21:19:12] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:12] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:12] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 11ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 15:49:12 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Change Password to New Password for user: user2
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user2","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 7ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-yNTxfEKgp7iTwr2tJRLic2EE64Q\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Verify Login with New Password for user: user2
+[2026-06-21 21:19:13] [INFO]: Reverting password back to original for database consistency...
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 9ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-21 21:19:13] [INFO]: Revert completed successfully for user: user2
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 9ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-SLSaf+5Cc+koALXHgHO0ibp52/M\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [400 Bad Request] in 9ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"39","etag":"W/\"27-/3QBp+XD6Pb/t6nzjDKP/Io8csY\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"error":"Incorrect current password."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Negative - Invalid Old Password for user: user1
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-xE2sTxm9llIpZcWe3JdKJ8TJmCM\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [400 Bad Request] in 5ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"38","etag":"W/\"26-Pl01Xaf6EGRZZWXpa/tP/MGUBfw\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"error":"Passwords cannot be empty."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Negative - Empty Password Fields for user: user1
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 12ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-IPQ2to5kmWWjI74tVKhRfACYNo4\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [400 Bad Request] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"112","etag":"W/\"70-dtP6ZTxHi7c3R9gVy1qvt9/In9M\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"error":"Password policy violation: Must be at least 6 characters and contain a number and special character."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Negative - Password Policy Violation for user: user1
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-cWsI0jfFZqL37u7T9KvkLn/FqBk\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [401 Unauthorized] in 5ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"31","etag":"W/\"1f-gawukVr0FB8x9tJ7cHf/c6WnV04\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"error":"Unauthorized token."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Negative - Unauthorized Token for user: user1
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-WWLxQwacFpLpld3ZEr7M1g7JnWI\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [401 Unauthorized] in 5ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"30","etag":"W/\"1e-KKYz9Y4ADTGits80khA7rj6Mmt0\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"error":"Token has expired."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Negative - Expired Token for user: user1
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-0OW4IH2lzPWpHcpFW6c3HEIcLNI\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"nonexistent_user","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [404 Not Found] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"27","etag":"W/\"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"error":"User not found."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Negative - Invalid User Login for user: nonexistent_user
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [200 OK] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-MHKmcAZSGdoQtGJ5ppzzvsF1wdY\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-21 21:19:13] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-21 21:19:13] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-21 21:19:13] [DEBUG]: Request Payload: {"newPassword":"*****","confirmPassword":"*****"}
+[2026-06-21 21:19:13] [INFO]: Received Response: [400 Bad Request] in 6ms
+[2026-06-21 21:19:13] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"96","etag":"W/\"60-xu/NyOQaj64FyvlV+op5hpR1tjM\"","date":"Sun, 21 Jun 2026 15:49:13 GMT","connection":"close"}
+[2026-06-21 21:19:13] [DEBUG]: Response Body: {"error":"Missing required fields: oldPassword, newPassword, and confirmPassword are required."}
+[2026-06-21 21:19:13] [INFO]: Test result added: [PASSED] Negative - Missing Required Fields for user: user1
+[2026-06-21 21:19:13] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782056953294.xlsx
+[2026-06-22 00:32:22] [DEBUG]: Successfully parsed 2 users from Excel sheet: D:\Antigravity\API_Credential_Automation\src\data\users.xlsx
+[2026-06-22 00:32:22] [INFO]: --- Starting E2E password change flow for user: user1 ---
+[2026-06-22 00:32:22] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:22] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:22] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:22] [INFO]: Received Response: [200 OK] in 78ms
+[2026-06-22 00:32:22] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-Wwh7IO8TuGHMQrItByrm5ooC30E\"","date":"Sun, 21 Jun 2026 19:02:22 GMT","connection":"close"}
+[2026-06-22 00:32:22] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:22] [INFO]: Test result added: [PASSED] Login with Current Password for user: user1
+[2026-06-22 00:32:22] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:22] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:22] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:22] [INFO]: Received Response: [200 OK] in 21ms
+[2026-06-22 00:32:22] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 19:02:22 GMT","connection":"close"}
+[2026-06-22 00:32:22] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-22 00:32:22] [INFO]: Test result added: [PASSED] Change Password to New Password for user: user1
+[2026-06-22 00:32:22] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:22] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:22] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:22] [INFO]: Received Response: [200 OK] in 13ms
+[2026-06-22 00:32:22] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-qRnc1NTNZ10wodLXorFBlZWMPqg\"","date":"Sun, 21 Jun 2026 19:02:22 GMT","connection":"close"}
+[2026-06-22 00:32:22] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:22] [INFO]: Test result added: [PASSED] Verify Login with New Password for user: user1
+[2026-06-22 00:32:22] [INFO]: Reverting password back to original for database consistency...
+[2026-06-22 00:32:22] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:22] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:22] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 14ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 19:02:22 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-22 00:32:23] [INFO]: Revert completed successfully for user: user1
+[2026-06-22 00:32:23] [INFO]: --- Starting E2E password change flow for user: user2 ---
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user2","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 15ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-Em7haSN/5O2aZj1mmfpmFYyAUVI\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Login with Current Password for user: user2
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 23ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Change Password to New Password for user: user2
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user2","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 14ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-TPukJ+zKaub5YfMsehkM/zJ+fmU\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Verify Login with New Password for user: user2
+[2026-06-22 00:32:23] [INFO]: Reverting password back to original for database consistency...
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 13ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"44","etag":"W/\"2c-84QBN9dni2WoJc8BqFYuX37HSkY\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"message":"Password changed successfully."}
+[2026-06-22 00:32:23] [INFO]: Revert completed successfully for user: user2
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 17ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-v1TYGDkLI8Xr4kS3ahfRp6iUSL8\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [400 Bad Request] in 12ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"39","etag":"W/\"27-/3QBp+XD6Pb/t6nzjDKP/Io8csY\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"error":"Incorrect current password."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Negative - Invalid Old Password for user: user1
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 9ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-cx5BERQFYSFq+M9zJ0Y1fhtaWAw\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [400 Bad Request] in 8ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"38","etag":"W/\"26-Pl01Xaf6EGRZZWXpa/tP/MGUBfw\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"error":"Passwords cannot be empty."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Negative - Empty Password Fields for user: user1
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 17ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-Y3VY9mRUsjHxA+LhnJZPZzAvZ7o\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [400 Bad Request] in 8ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"112","etag":"W/\"70-dtP6ZTxHi7c3R9gVy1qvt9/In9M\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"error":"Password policy violation: Must be at least 6 characters and contain a number and special character."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Negative - Password Policy Violation for user: user1
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 9ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-/eMTS/c0xQOHkPMLCWxaMmbWTCs\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [401 Unauthorized] in 8ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"31","etag":"W/\"1f-gawukVr0FB8x9tJ7cHf/c6WnV04\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"error":"Unauthorized token."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Negative - Unauthorized Token for user: user1
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 8ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-pZTPAXbwyC9TWtOSDExejFTajo0\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"oldPassword":"*****","newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [401 Unauthorized] in 14ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"30","etag":"W/\"1e-KKYz9Y4ADTGits80khA7rj6Mmt0\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"error":"Token has expired."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Negative - Expired Token for user: user1
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 11ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-2bBaXcgi6AXiysQzAYZs2uVOs5U\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"nonexistent_user","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [404 Not Found] in 10ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"27","etag":"W/\"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"error":"User not found."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Negative - Invalid User Login for user: nonexistent_user
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/login
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"username":"user1","password":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [200 OK] in 8ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"136","etag":"W/\"88-62L23X/bIjHeZiTL7BrFnJrA+sA\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"accessToken":"*****","refreshToken":"*****","expiresIn":3600}
+[2026-06-22 00:32:23] [INFO]: Sending Request: [POST] http://localhost:3000/api/change-password
+[2026-06-22 00:32:23] [DEBUG]: Request Headers: {"Content-Type":"application/json","Authorization":"Bearer *****"}
+[2026-06-22 00:32:23] [DEBUG]: Request Payload: {"newPassword":"*****","confirmPassword":"*****"}
+[2026-06-22 00:32:23] [INFO]: Received Response: [400 Bad Request] in 7ms
+[2026-06-22 00:32:23] [DEBUG]: Response Headers: {"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"application/json; charset=utf-8","content-length":"96","etag":"W/\"60-xu/NyOQaj64FyvlV+op5hpR1tjM\"","date":"Sun, 21 Jun 2026 19:02:23 GMT","connection":"close"}
+[2026-06-22 00:32:23] [DEBUG]: Response Body: {"error":"Missing required fields: oldPassword, newPassword, and confirmPassword are required."}
+[2026-06-22 00:32:23] [INFO]: Test result added: [PASSED] Negative - Missing Required Fields for user: user1
+[2026-06-22 00:32:23] [INFO]: Excel result report successfully written to D:\Antigravity\API_Credential_Automation\reports\execution_report_1782068543567.xlsx
